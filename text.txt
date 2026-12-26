@@ -1,0 +1,3 @@
+Front Camera
+Specifies the name or type of the device's front-facing camera system.
+TrueDepth Camera
